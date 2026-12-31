@@ -1,6 +1,6 @@
 def suma(a, b):
     return a + b
-
+#Retorna suma de a y b
 def resta(a, b):
     return a - b
 
